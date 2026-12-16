@@ -1,4 +1,4 @@
-👋 Hi, I’m @Aathisesan
+👋 Hi, I’m @Aathi
 - 🔭 I’m currently working on Backend development 🔙
 - 👯 I’m looking to collaborate on backend projects 🧑‍💻
 - 📫 How to reach me: rpaathi777@gmail.com 📬
